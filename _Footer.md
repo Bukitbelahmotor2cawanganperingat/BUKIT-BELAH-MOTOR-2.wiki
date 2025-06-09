@@ -1,1 +1,0 @@
-![](file:///C:/Users/user/Downloads/WhatsApp%20Image%202025-06-09%20at%2011.55.26%20AM.jpeg)
